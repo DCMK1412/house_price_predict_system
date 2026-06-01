@@ -130,11 +130,28 @@ Used to analyze prediction errors and model behavior.
 
 ---
 
-## Future Improvements
+## API Deployment
 
-* Advanced Feature Engineering
-* Optuna Hyperparameter Optimization
-* Model Deployment with FastAPI
-* Interactive Prediction Dashboard
+The trained XGBoost model was deployed using FastAPI.
+
+### Run API
+uvicorn app:app --reload
+
+## Example Request
+{
+  "Overall_Qual": 8,
+  "Gr_Liv_Area": 2000,
+  "Garage_Cars": 2,
+  "Total_Bsmt_SF": 1000,
+  "Year_Built": 2015
+  ...
+}
+
+Response body
+
+{
+  "predicted_price": 137019.95
+}
 
 ---
+
